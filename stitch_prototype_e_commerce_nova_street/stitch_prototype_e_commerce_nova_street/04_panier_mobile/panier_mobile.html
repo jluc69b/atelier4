@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA STREET — Panier (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#171717',
+        'on-primary': '#FFFFFF',
+        'accent': '#C7F36B',
+        'on-accent': '#171717',
+        'secondary': '#666666',
+        'on-secondary': '#FFFFFF',
+        'background': '#F5F3EE',
+        'on-background': '#171717',
+        'surface': '#FFFFFF',
+        'on-surface': '#171717',
+        'surface-container': '#EBE8E1',
+        'on-surface-container': '#171717',
+        'muted': '#666666',
+        'outline': '#8A877F',
+        'outline-variant': '#D8D5CC',
+        'success': '#176B4D',
+        'on-success': '#FFFFFF',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'warning': '#8A4B08',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Header Mobile -->
+  <header class="sticky top-0 z-30 bg-background border-b border-outline-variant">
+    <div class="px-md h-[60px] flex items-center justify-between">
+      <a href="../catalogue-mobile/CatalogueMobile.html" aria-label="Retour au catalogue" class="w-[48px] h-[48px] inline-flex items-center justify-center rounded text-on-background hover:bg-surface-container">
+        <span class="material-symbols-outlined">arrow_back</span>
+      </a>
+      <a href="../accueil-mobile/AccueilMobile.html" class="font-display text-title-md tracking-tight text-on-background">NOVA STREET</a>
+      <a href="../panier-mobile/PanierMobile.html" aria-label="Voir le panier" class="relative w-[48px] h-[48px] inline-flex items-center justify-center rounded hover:bg-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+        <span id="nav-cart-count" role="status" class="absolute top-xs right-xs inline-flex items-center justify-center min-w-[20px] h-[20px] px-xs rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums"><span>1</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 px-md pt-md pb-[84px] flex flex-col gap-lg">
+    <div>
+      <h1 class="font-display text-display-lg-mobile text-on-background" data-design-text-token="display-lg-mobile">MON PANIER</h1>
+      <p class="font-body text-body-md text-muted mt-xs">Prototype sans paiement réel</p>
+    </div>
+
+    <div id="cart-filled" class="flex flex-col gap-md">
+      <div id="cart-items-list" class="flex flex-col gap-md"></div>
+
+      <section class="bg-surface border border-outline-variant rounded-md p-md flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-title-md text-on-surface">Total indicatif</span>
+          <span id="cart-total" class="font-headline text-headline-md text-on-surface tabular-nums">145,00 €</span>
+        </div>
+
+        <button id="demo-proceed-btn" type="button" class="w-full inline-flex items-center justify-center min-h-[48px] px-lg bg-primary text-on-primary rounded font-label text-label-lg uppercase">
+          Poursuivre
+        </button>
+
+        <a href="../catalogue-mobile/CatalogueMobile.html" class="w-full inline-flex items-center justify-center min-h-[48px] px-lg bg-surface text-on-surface border border-outline rounded font-label text-label-lg uppercase">
+          Continuer mes achats
+        </a>
+
+        <p id="demo-notice" hidden role="status" class="p-sm rounded bg-surface-container text-on-surface-container font-body text-body-md">
+          Fin du parcours prototype : aucun paiement réel n&#39;est déclenché.
+        </p>
+
+        <button id="clear-cart-btn" type="button" class="self-start font-label text-label-sm text-muted underline">
+          Tester l&#39;état « Panier vide »
+        </button>
+      </section>
+    </div>
+
+    <!-- État A : Panier vide -->
+    <section id="cart-empty" hidden class="bg-surface border border-outline-variant rounded-md p-xl text-center flex flex-col items-center gap-md">
+      <span class="material-symbols-outlined text-[40px] text-muted" aria-hidden="true">shopping_bag</span>
+      <h2 class="font-headline text-headline-md text-on-surface">Votre panier est vide</h2>
+      <p class="font-body text-body-md text-muted">Vous n&#39;avez pas encore ajouté de produit.</p>
+      <a href="../catalogue-mobile/CatalogueMobile.html" class="w-full inline-flex items-center justify-center min-h-[48px] px-lg bg-accent text-on-accent rounded font-label text-label-lg uppercase">
+        Découvrir la collection
+      </a>
+    </section>
+  </main>
+
+  <!-- Navigation basse mobile persistante -->
+  <nav aria-label="Navigation mobile" class="fixed bottom-0 inset-x-0 z-30 h-[64px] bg-surface border-t border-outline-variant grid grid-cols-3">
+    <a href="../accueil-mobile/AccueilMobile.html" class="flex flex-col items-center justify-center gap-xs text-muted font-label text-label-sm">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+      <span>Accueil</span>
+    </a>
+    <a href="../catalogue-mobile/CatalogueMobile.html" class="flex flex-col items-center justify-center gap-xs text-muted font-label text-label-sm">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span>
+      <span>Catalogue</span>
+    </a>
+    <a href="../panier-mobile/PanierMobile.html" aria-current="page" class="flex flex-col items-center justify-center gap-xs text-on-surface font-label text-label-sm font-semibold">
+      <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shopping_bag</span>
+      <span>Panier</span>
+    </a>
+  </nav>
+
+  <script data-stitch-original-script="6d019e6e2cf57b59===../../images/prod_veste_technique.jpg">
+    (function () {
+      var defaultCart = [{ id: 'veste', name: 'Veste Technique Oversize', price: 145, size: 'M', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBN7A77wlQBo3OMJ5N7s_9o2cq1PUcJsgTSPCeK7YLSe8GofzbRpBQvo2d2SsUpNv1pmkKkLyCClRfmixO5ccK1pHu_6wfTLV_ugnTvHZNRMArdOS05pPoKWjqZveBSRdChLcOUYg_aAhHDOvknxg2hRr3gJ48S-YwmXaKGxnMFfabprT2zGf07-jYO7FdpLVbP0cvL9c_J4KgoneEUTpGPOoqBjsqqJwGC12cr55clxPLlMeMeN1Htg15yLkM' }];
+      function getCart() {
+        try { var r = localStorage.getItem('nova_street_cart'); return r === null ? defaultCart.slice() : JSON.parse(r); }
+        catch (e) { return defaultCart.slice(); }
+      }
+      function saveCart(c) { try { localStorage.setItem('nova_street_cart', JSON.stringify(c)); } catch (e) {} }
+      function fmt(v) { return v.toFixed(2).replace('.', ',') + ' €'; }
+
+      function render() {
+        var cart = getCart();
+        var count = cart.reduce(function (s, it) { return s + (it.qty || 1); }, 0);
+        document.getElementById('nav-cart-count').querySelector('span').textContent = String(count);
+        var filled = document.getElementById('cart-filled');
+        var empty = document.getElementById('cart-empty');
+        var list = document.getElementById('cart-items-list');
+        if (!cart.length) { filled.setAttribute('hidden', ''); empty.removeAttribute('hidden'); return; }
+        empty.setAttribute('hidden', ''); filled.removeAttribute('hidden');
+        list.innerHTML = '';
+        var total = 0;
+        cart.forEach(function (item, idx) {
+          var lt = item.price * (item.qty || 1); total += lt;
+          var art = document.createElement('article');
+          art.className = 'flex gap-sm bg-surface border border-outline-variant rounded-md p-sm items-start';
+          art.innerHTML =
+            '<img src="' + item.img + '" alt="' + item.name + '" class="w-20 aspect-[4/5] object-cover rounded border border-outline-variant shrink-0">' +
+            '<div class="flex-1 min-w-0 flex flex-col gap-xs">' +
+              '<h2 class="font-headline text-body-md font-medium text-on-surface">' + item.name + '</h2>' +
+              '<span class="font-body text-body-md text-muted">Taille : ' + item.size + '</span>' +
+              '<span class="font-label text-label-md text-on-surface tabular-nums">' + fmt(lt) + '</span>' +
+              '<div class="flex items-center justify-between pt-xs">' +
+                '<div class="inline-flex items-center border border-outline rounded">' +
+                  '<button type="button" data-action="dec" data-idx="' + idx + '" aria-label="Diminuer" class="w-[36px] h-[36px] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">remove</span></button>' +
+                  '<span class="px-sm font-label text-label-sm tabular-nums">' + item.qty + '</span>' +
+                  '<button type="button" data-action="inc" data-idx="' + idx + '" aria-label="Augmenter" class="w-[36px] h-[36px] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">add</span></button>' +
+                '</div>' +
+                '<button type="button" data-action="del" data-idx="' + idx + '" class="font-label text-label-sm text-error underline min-h-[36px] px-xs">Supprimer</button>' +
+              '</div>' +
+            '</div>';
+          list.appendChild(art);
+        });
+        document.getElementById('cart-total').textContent = fmt(total);
+        list.querySelectorAll('button[data-action]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var i = parseInt(b.getAttribute('data-idx'), 10);
+            var a = b.getAttribute('data-action');
+            var c = getCart();
+            if (a === 'inc') c[i].qty = (c[i].qty || 1) + 1;
+            if (a === 'dec') { if ((c[i].qty || 1) > 1) c[i].qty -= 1; else c.splice(i, 1); }
+            if (a === 'del') c.splice(i, 1);
+            saveCart(c); render();
+          });
+        });
+      }
+      document.getElementById('clear-cart-btn').addEventListener('click', function () { saveCart([]); render(); });
+      document.getElementById('demo-proceed-btn').addEventListener('click', function () { document.getElementById('demo-notice').removeAttribute('hidden'); });
+      render();
+    })();
+  </script>
+
+
+</body></html>

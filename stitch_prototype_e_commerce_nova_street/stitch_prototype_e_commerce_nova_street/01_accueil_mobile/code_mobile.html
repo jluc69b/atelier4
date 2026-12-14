@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA STREET — Accueil (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#171717',
+        'on-primary': '#FFFFFF',
+        'accent': '#C7F36B',
+        'on-accent': '#171717',
+        'secondary': '#666666',
+        'on-secondary': '#FFFFFF',
+        'background': '#F5F3EE',
+        'on-background': '#171717',
+        'surface': '#FFFFFF',
+        'on-surface': '#171717',
+        'surface-container': '#EBE8E1',
+        'on-surface-container': '#171717',
+        'muted': '#666666',
+        'outline': '#8A877F',
+        'outline-variant': '#D8D5CC',
+        'success': '#176B4D',
+        'on-success': '#FFFFFF',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'warning': '#8A4B08',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Header Mobile (Shell identique) -->
+  <header class="sticky top-0 z-30 bg-background border-b border-outline-variant">
+    <div class="px-md h-[60px] flex items-center justify-between">
+      <button id="menu-toggle-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" class="w-[48px] h-[48px] inline-flex items-center justify-center rounded text-on-background hover:bg-surface-container">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+
+      <a href="../accueil-mobile/AccueilMobile.html" class="font-display text-title-md tracking-tight text-on-background">
+        <span data-design-text-token="title-md">NOVA STREET</span>
+      </a>
+
+      <a href="../panier-mobile/PanierMobile.html" aria-label="Voir le panier" class="relative w-[48px] h-[48px] inline-flex items-center justify-center rounded hover:bg-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+        <span id="nav-cart-count" role="status" class="absolute top-xs right-xs inline-flex items-center justify-center min-w-[20px] h-[20px] px-xs rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums">
+          <span>1</span>
+        </span>
+      </a>
+    </div>
+
+    <nav id="mobile-drawer" hidden aria-label="Menu mobile" class="border-t border-outline-variant bg-surface px-md py-md flex flex-col gap-xs">
+      <a href="../accueil-mobile/AccueilMobile.html" class="min-h-[48px] flex items-center px-sm rounded bg-surface-container font-label text-label-md text-on-surface">Accueil</a>
+      <a href="../catalogue-mobile/CatalogueMobile.html" class="min-h-[48px] flex items-center px-sm rounded font-label text-label-md text-on-surface hover:bg-surface-container">Catalogue</a>
+      <a href="../panier-mobile/PanierMobile.html" class="min-h-[48px] flex items-center px-sm rounded font-label text-label-md text-on-surface hover:bg-surface-container">Mon panier</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 px-md pt-md pb-[84px] flex flex-col gap-xl">
+    <!-- Hero Mobile -->
+    <section class="flex flex-col gap-md">
+      <div class="relative aspect-[4/3] w-full rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjkebKalAYCKYwq4wSK8y0H3NplKUTnDOkWst0SBc9jL51_xF0gr3LPEYzzsl-hv3BBYHGNVQnDN5j78gwzcRcZ1Bomx9Oteryq0ACXb5K1bNHhIAbnfIiFmUJUJY8l3eZHS6TMNnR_nwGvfW2Sj7jsfRWMhyiTzBmLSikCARksb62q5NmtWvr-4Cu38VM0hUr_B_J2zmqwe3KOgmiqZJHAsw7FdZOyU2Bfc_f9G0P3RhlPvEtMm0yPw" alt="Silhouette urbaine NOVA STREET" class="w-full h-full object-cover">
+        <span class="absolute top-sm left-sm bg-surface-container text-on-surface-container border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm uppercase tracking-wider">
+          Nouvelle collection
+        </span>
+        <span class="absolute bottom-sm right-sm bg-surface text-on-surface border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm">
+          Visuel d&#39;exemple
+        </span>
+      </div>
+
+      <h1 class="font-display text-display-lg-mobile text-on-background text-balance" data-design-text-token="display-lg-mobile">
+        SILHOUETTES URBAINES &amp; COUPES STRUCTURÉES
+      </h1>
+
+      <p class="font-body text-body-md text-muted text-pretty" data-design-text-token="body-md">
+        Découvrez l&#39;univers NOVA STREET : des pièces essentielles pensées pour le quotidien urbain, entre matières techniques et lignes minimalistes.
+      </p>
+
+      <a href="../catalogue-mobile/CatalogueMobile.html" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="w-full inline-flex items-center justify-center gap-sm min-h-[48px] px-lg py-sm bg-accent text-on-accent rounded font-label text-label-lg uppercase tracking-wide hover:bg-primary hover:text-on-primary transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg">Découvrir la collection</span>
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+
+    <!-- À la une (2 colonnes) -->
+    <section class="border-t border-outline-variant pt-lg flex flex-col gap-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-on-background" data-design-text-token="headline-md">À LA UNE</h2>
+        <a href="../catalogue-mobile/CatalogueMobile.html" class="min-h-[44px] inline-flex items-center font-label text-label-md text-on-background underline">
+          Tout voir
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 gap-md items-stretch">
+        <a href="../fiche-produit-a-mobile/FicheProduitAMobile.html?produit=veste" class="flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden">
+          <div class="relative aspect-[4/5] w-full bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBN7A77wlQBo3OMJ5N7s_9o2cq1PUcJsgTSPCeK7YLSe8GofzbRpBQvo2d2SsUpNv1pmkKkLyCClRfmixO5ccK1pHu_6wfTLV_ugnTvHZNRMArdOS05pPoKWjqZveBSRdChLcOUYg_aAhHDOvknxg2hRr3gJ48S-YwmXaKGxnMFfabprT2zGf07-jYO7FdpLVbP0cvL9c_J4KgoneEUTpGPOoqBjsqqJwGC12cr55clxPLlMeMeN1Htg15yLkM" alt="Veste Technique Oversize" class="w-full h-full object-cover">
+            <span class="absolute bottom-xs right-xs bg-surface text-on-surface border border-outline-variant px-xs py-xs rounded-sm font-label text-label-sm">Exemple</span>
+          </div>
+          <div class="p-sm flex flex-col gap-xs flex-1 justify-between">
+            <h3 class="font-headline text-body-md font-medium text-on-surface">Veste Technique Oversize</h3>
+            <span class="font-label text-label-md text-on-surface tabular-nums">145,00 €</span>
+          </div>
+        </a>
+
+        <a href="../fiche-produit-a-mobile/FicheProduitAMobile.html?produit=hoodie" class="flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden">
+          <div class="relative aspect-[4/5] w-full bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCD7BniTVwR1nZBoAXSticawHFl66GjeMBn35mLk4dASTNL_UBwj1y3K5ZY-E2OH-W117qibPlRb753JqXRdqGxaoXL-fVmINOBlVpCVIzlyWKMWn0talG7NN20WbAN2bOTcxnAN5wbmsG8_afdM7YiZ7AkKi3kVqeG-1JDzTNOeayANxMgpvBOFDZDxxbnHpNoK3togzYs5Yie3esA-mkkoCpaxqJPbkM_c8HEqFWD4nuLVGUHBc6psg" alt="Hoodie Lourd Architectural" class="w-full h-full object-cover">
+            <span class="absolute bottom-xs right-xs bg-surface text-on-surface border border-outline-variant px-xs py-xs rounded-sm font-label text-label-sm">Exemple</span>
+          </div>
+          <div class="p-sm flex flex-col gap-xs flex-1 justify-between">
+            <h3 class="font-headline text-body-md font-medium text-on-surface">Hoodie Lourd Architectural</h3>
+            <span class="font-label text-label-md text-on-surface tabular-nums">95,00 €</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Navigation basse mobile persistante -->
+  <nav aria-label="Navigation mobile" class="fixed bottom-0 inset-x-0 z-30 h-[64px] bg-surface border-t border-outline-variant grid grid-cols-3">
+    <a href="../accueil-mobile/AccueilMobile.html" aria-current="page" class="flex flex-col items-center justify-center gap-xs text-on-surface font-label text-label-sm font-semibold">
+      <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+      <span>Accueil</span>
+    </a>
+    <a href="../catalogue-mobile/CatalogueMobile.html" class="flex flex-col items-center justify-center gap-xs text-muted font-label text-label-sm">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span>
+      <span>Catalogue</span>
+    </a>
+    <a href="../panier-mobile/PanierMobile.html" class="flex flex-col items-center justify-center gap-xs text-muted font-label text-label-sm">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+      <span>Panier</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-toggle-btn');
+      var drawer = document.getElementById('mobile-drawer');
+      btn.addEventListener('click', function () {
+        var open = !drawer.hasAttribute('hidden');
+        if (open) { drawer.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+        else { drawer.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+      });
+      try {
+        var raw = localStorage.getItem('nova_street_cart');
+        if (raw !== null) {
+          var count = JSON.parse(raw).reduce(function (s, it) { return s + (it.qty || 1); }, 0);
+          document.getElementById('nav-cart-count').querySelector('span').textContent = String(count);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

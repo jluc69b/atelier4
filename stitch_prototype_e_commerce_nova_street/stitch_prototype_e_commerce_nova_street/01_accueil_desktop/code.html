@@ -1,0 +1,301 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA STREET — Accueil (Desktop)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#171717',
+        'on-primary': '#FFFFFF',
+        'accent': '#C7F36B',
+        'on-accent': '#171717',
+        'secondary': '#666666',
+        'on-secondary': '#FFFFFF',
+        'background': '#F5F3EE',
+        'on-background': '#171717',
+        'surface': '#FFFFFF',
+        'on-surface': '#171717',
+        'surface-container': '#EBE8E1',
+        'on-surface-container': '#171717',
+        'muted': '#666666',
+        'outline': '#8A877F',
+        'outline-variant': '#D8D5CC',
+        'success': '#176B4D',
+        'on-success': '#FFFFFF',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'warning': '#8A4B08',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header Desktop (Shell identique) -->
+  <header class="sticky top-0 z-30 bg-background border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-xl h-[72px] flex items-center justify-between gap-lg">
+      <a href="../accueil-desktop/AccueilDesktop.html" class="font-display text-headline-md tracking-tight text-on-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm px-xs">
+        <span data-design-text-token="headline-md">NOVA STREET</span>
+      </a>
+
+      <nav aria-label="Navigation principale" class="flex items-center gap-xl">
+        <a href="../accueil-desktop/AccueilDesktop.html" aria-current="page" class="min-h-[48px] inline-flex items-center font-label text-label-md text-on-background border-b-2 border-primary">
+          <span data-design-text-token="label-md">Accueil</span>
+        </a>
+        <a href="../catalogue-desktop/CatalogueDesktop.html" class="min-h-[48px] inline-flex items-center font-label text-label-md text-muted hover:text-on-background transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Catalogue</span>
+        </a>
+        <a href="../panier-desktop/PanierDesktop.html" aria-label="Voir le panier" class="relative min-h-[48px] inline-flex items-center gap-sm px-sm rounded hover:bg-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Panier</span>
+          <!-- COMPONENT: badge-numeric -->
+          <span id="nav-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[20px] h-[20px] px-xs rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">1</span>
+          </span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-xl pt-xl pb-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-center">
+        <div class="lg:col-span-5 flex flex-col items-start gap-lg">
+          <!-- COMPONENT: badge-status -->
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-sm py-xs rounded-sm bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-sm uppercase tracking-wider">
+            <span data-design-text-token="label-sm">Nouvelle collection · Automne / Hiver</span>
+          </span>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-on-background text-balance">SILHOUETTES URBAINES &amp; COUPES STRUCTURÉES</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-muted text-pretty max-w-prose">Découvrez l&#39;univers NOVA STREET : des pièces essentielles pensées pour le quotidien urbain, entre matières techniques et lignes minimalistes.</p>
+
+          <div class="flex flex-wrap items-center gap-md pt-sm">
+            <!-- COMPONENT: button-accent -->
+            <a href="../catalogue-desktop/CatalogueDesktop.html" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="inline-flex items-center justify-center gap-sm min-h-[48px] px-lg py-sm bg-accent text-on-accent rounded font-label text-label-lg uppercase tracking-wide transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Découvrir la collection</span>
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjkebKalAYCKYwq4wSK8y0H3NplKUTnDOkWst0SBc9jL51_xF0gr3LPEYzzsl-hv3BBYHGNVQnDN5j78gwzcRcZ1Bomx9Oteryq0ACXb5K1bNHhIAbnfIiFmUJUJY8l3eZHS6TMNnR_nwGvfW2Sj7jsfRWMhyiTzBmLSikCARksb62q5NmtWvr-4Cu38VM0hUr_B_J2zmqwe3KOgmiqZJHAsw7FdZOyU2Bfc_f9G0P3RhlPvEtMm0yPw" alt="Silhouette urbaine NOVA STREET en veste technique noire sur fond architectural béton" class="w-full h-full object-cover -scale-x-100">
+            <span class="absolute bottom-md right-md bg-surface text-on-surface border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm">
+              <span data-design-text-token="label-sm">Visuel d&#39;exemple · Illustration d&#39;ambiance</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À la une (Aperçu produits) -->
+    <section class="max-w-7xl mx-auto px-xl py-2xl border-t border-outline-variant">
+      <div class="flex items-end justify-between gap-md mb-xl">
+        <div>
+          <h2 class="font-headline text-headline-lg text-on-background" data-design-text-token="headline-lg">À LA UNE</h2>
+          <p class="font-body text-body-md text-muted mt-xs" data-design-text-token="body-md">
+            Sélection de pièces phares de la nouvelle collection (données fictives de démonstration).
+          </p>
+        </div>
+        <a href="../catalogue-desktop/CatalogueDesktop.html" class="min-h-[48px] inline-flex items-center gap-xs font-label text-label-md text-on-background hover:underline">
+          <span data-design-text-token="label-md">Voir tout le catalogue</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+        <!-- Produit 1 -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../fiche-produit-a-desktop/FicheProduitADesktop.html?produit=veste" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="relative aspect-[4/5] w-full bg-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBN7A77wlQBo3OMJ5N7s_9o2cq1PUcJsgTSPCeK7YLSe8GofzbRpBQvo2d2SsUpNv1pmkKkLyCClRfmixO5ccK1pHu_6wfTLV_ugnTvHZNRMArdOS05pPoKWjqZveBSRdChLcOUYg_aAhHDOvknxg2hRr3gJ48S-YwmXaKGxnMFfabprT2zGf07-jYO7FdpLVbP0cvL9c_J4KgoneEUTpGPOoqBjsqqJwGC12cr55clxPLlMeMeN1Htg15yLkM" alt="Veste Technique Oversize noire" class="w-full h-full object-cover">
+            <span class="absolute top-sm left-sm bg-accent text-on-accent px-sm py-xs rounded-sm font-label text-label-sm uppercase tracking-wider">
+              <span data-design-text-token="label-sm">Nouveau</span>
+            </span>
+            <span class="absolute bottom-sm right-sm bg-surface text-on-surface border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm">
+              <span data-design-text-token="label-sm">Visuel d&#39;exemple</span>
+            </span>
+          </div>
+          <div class="p-md flex flex-col gap-xs flex-1 justify-between">
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface group-hover:underline" data-design-text-token="title-md">Veste Technique Oversize</h3>
+              <p class="font-body text-body-md text-muted mt-xs" data-design-text-token="body-md">Coton déperlant structuré</p>
+            </div>
+            <div class="flex items-center justify-between pt-sm border-t border-outline-variant mt-sm">
+              <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">145,00 €</span>
+              <span class="font-label text-label-sm text-muted inline-flex items-center gap-xs">
+                <span data-design-text-token="label-sm">Voir</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Produit 2 -->
+        <a href="../fiche-produit-a-desktop/FicheProduitADesktop.html?produit=hoodie" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="relative aspect-[4/5] w-full bg-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsR3PBFYp-13TpGKd6VcqZQWl6CFjxUdjWYRmc3d7QsvU35OJ1-1E6nV8kXmOCuKAhjLkVpBMMrP7oXPOgItobo2LwuR2j3syDiO2GB09aJi0rIOSwQGOCNE2-siLC6-1O-Xhsm2IygEE6J7ywNSUGxIcjoOvptUGvVuTXVDspEb1uYto48Bp8pJVgYsZVXCq4JgyoXA4ITa2blvIuhew3axYlMq9cTO_ghhMfx-nKBE-y0HE4UMViHQ" alt="Hoodie Lourd Architectural ivoire" class="w-full h-full object-cover">
+            <span class="absolute bottom-sm right-sm bg-surface text-on-surface border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm">
+              <span data-design-text-token="label-sm">Visuel d&#39;exemple</span>
+            </span>
+          </div>
+          <div class="p-md flex flex-col gap-xs flex-1 justify-between">
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface group-hover:underline" data-design-text-token="title-md">Hoodie Lourd Architectural</h3>
+              <p class="font-body text-body-md text-muted mt-xs" data-design-text-token="body-md">Molleton 460 g/m² ivoire</p>
+            </div>
+            <div class="flex items-center justify-between pt-sm border-t border-outline-variant mt-sm">
+              <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">95,00 €</span>
+              <span class="font-label text-label-sm text-muted inline-flex items-center gap-xs">
+                <span data-design-text-token="label-sm">Voir</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Produit 3 -->
+        <a href="../fiche-produit-a-desktop/FicheProduitADesktop.html?produit=pantalon" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="relative aspect-[4/5] w-full bg-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBM2t1nIi3UAWsjZN6tKDTo0M_MwBn4g4AqlJKaV8rVD_-GZ6SDtUXxIBRrSGkCbUIVq6RSyglcCTZ5_rT5FKhCOTqXGwioYlYDLR-cqFEmydLCSMx4EQQUnHSz7D46EP4vWKFGlDmJCCAqNenPMEQw4wJZQ1kHbX39TNWlyVWQLoaAjZD2Hg_mpjyo_UfqJ6OeKyVjNdH4GzyGoGhPX5eWZgK-oNww3fXNch32_LdsJ_Q1kDPqDYQ5QdaB" alt="Pantalon Cargo Coupe Large anthracite" class="w-full h-full object-cover">
+            <span class="absolute bottom-sm right-sm bg-surface text-on-surface border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm">
+              <span data-design-text-token="label-sm">Visuel d&#39;exemple</span>
+            </span>
+          </div>
+          <div class="p-md flex flex-col gap-xs flex-1 justify-between">
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface group-hover:underline" data-design-text-token="title-md">Pantalon Cargo Coupe Large</h3>
+              <p class="font-body text-body-md text-muted mt-xs" data-design-text-token="body-md">Sergé technique anthracite</p>
+            </div>
+            <div class="flex items-center justify-between pt-sm border-t border-outline-variant mt-sm">
+              <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">110,00 €</span>
+              <span class="font-label text-label-sm text-muted inline-flex items-center gap-xs">
+                <span data-design-text-token="label-sm">Voir</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Produit 4 -->
+        <a href="../fiche-produit-a-desktop/FicheProduitADesktop.html?produit=tshirt" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full bg-surface border border-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="relative aspect-[4/5] w-full bg-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgE-wOwxRBIly8nM9MwA_EfhMS-Qms46X49GsWW3ydN6A4hr59jz526RloFZfxKzD65QhwIUv5LmrWPpDKrGwXBBhjw0tEmhX0myCg7yBKDYyf0RhqzTBhOH0UDDnjV3WSiHrD9z-Vgfx1ohO_MF6zsBxT7Bs0Nyb0f-AKDyp6S3sb5eGu7B7A_VXwSQ3689PJV2St7yaqerIyV8cCdwwV4ndI_r_lwjIY_tekfutxLJJ16gtVp9E6" alt="T-Shirt Boxy Heavyweight gris" class="w-full h-full object-cover">
+            <span class="absolute bottom-sm right-sm bg-surface text-on-surface border border-outline-variant px-sm py-xs rounded-sm font-label text-label-sm">
+              <span data-design-text-token="label-sm">Visuel d&#39;exemple</span>
+            </span>
+          </div>
+          <div class="p-md flex flex-col gap-xs flex-1 justify-between">
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface group-hover:underline" data-design-text-token="title-md">T-Shirt Boxy Heavyweight</h3>
+              <p class="font-body text-body-md text-muted mt-xs" data-design-text-token="body-md">Jersey épais 280 g/m²</p>
+            </div>
+            <div class="flex items-center justify-between pt-sm border-t border-outline-variant mt-sm">
+              <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">48,00 €</span>
+              <span class="font-label text-label-sm text-muted inline-flex items-center gap-xs">
+                <span data-design-text-token="label-sm">Voir</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Desktop (Shell identique) -->
+  <footer class="border-t border-outline-variant bg-background mt-auto">
+    <div class="max-w-7xl mx-auto px-xl py-xl flex flex-wrap items-center justify-between gap-md">
+      <div class="flex flex-col gap-xs">
+        <span class="font-display text-title-md text-on-background" data-design-text-token="title-md">NOVA STREET</span>
+        <span class="font-label text-label-sm text-muted" data-design-text-token="label-sm">
+          Prototype UI/UX · Visuels et prix indicatifs d&#39;exemple · Sans backend ni paiement
+        </span>
+      </div>
+      <div class="flex items-center gap-lg">
+        <a href="../accueil-desktop/AccueilDesktop.html" class="font-label text-label-md text-muted hover:text-on-background">Accueil</a>
+        <a href="../catalogue-desktop/CatalogueDesktop.html" class="font-label text-label-md text-muted hover:text-on-background">Catalogue</a>
+        <a href="../panier-desktop/PanierDesktop.html" class="font-label text-label-md text-muted hover:text-on-background">Panier</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('nova_street_cart');
+        if (raw !== null) {
+          var items = JSON.parse(raw);
+          var count = items.reduce(function (sum, it) { return sum + (it.qty || 1); }, 0);
+          var el = document.getElementById('nav-cart-count');
+          if (el) el.querySelector('span').textContent = String(count);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
