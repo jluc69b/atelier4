@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="fr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOVA STREET — Panier (Mobile)</title>
+  <title>NOVA STREET â€” Panier (Mobile)</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -106,7 +106,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <main class="flex-1 px-md pt-md pb-[84px] flex flex-col gap-lg">
     <div>
       <h1 class="font-display text-display-lg-mobile text-on-background" data-design-text-token="display-lg-mobile">MON PANIER</h1>
-      <p class="font-body text-body-md text-muted mt-xs">Prototype sans paiement réel</p>
+      <p class="font-body text-body-md text-muted mt-xs">Prototype sans paiement rÃ©el</p>
     </div>
 
     <div id="cart-filled" class="flex flex-col gap-md">
@@ -115,7 +115,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section class="bg-surface border border-outline-variant rounded-md p-md flex flex-col gap-md">
         <div class="flex items-center justify-between">
           <span class="font-headline text-title-md text-on-surface">Total indicatif</span>
-          <span id="cart-total" class="font-headline text-headline-md text-on-surface tabular-nums">145,00 €</span>
+          <span id="cart-total" class="font-headline text-headline-md text-on-surface tabular-nums">145,00 â‚¬</span>
         </div>
 
         <button id="demo-proceed-btn" type="button" class="w-full inline-flex items-center justify-center min-h-[48px] px-lg bg-primary text-on-primary rounded font-label text-label-lg uppercase">
@@ -127,22 +127,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </a>
 
         <p id="demo-notice" hidden role="status" class="p-sm rounded bg-surface-container text-on-surface-container font-body text-body-md">
-          Fin du parcours prototype : aucun paiement réel n&#39;est déclenché.
+          Fin du parcours prototype : aucun paiement rÃ©el n&#39;est dÃ©clenchÃ©.
         </p>
 
         <button id="clear-cart-btn" type="button" class="self-start font-label text-label-sm text-muted underline">
-          Tester l&#39;état « Panier vide »
+          Tester l&#39;Ã©tat Â« Panier vide Â»
         </button>
       </section>
     </div>
 
-    <!-- État A : Panier vide -->
+    <!-- Ã‰tat A : Panier vide -->
     <section id="cart-empty" hidden class="bg-surface border border-outline-variant rounded-md p-xl text-center flex flex-col items-center gap-md">
       <span class="material-symbols-outlined text-[40px] text-muted" aria-hidden="true">shopping_bag</span>
       <h2 class="font-headline text-headline-md text-on-surface">Votre panier est vide</h2>
-      <p class="font-body text-body-md text-muted">Vous n&#39;avez pas encore ajouté de produit.</p>
+      <p class="font-body text-body-md text-muted">Vous n&#39;avez pas encore ajoutÃ© de produit.</p>
       <a href="../catalogue-mobile/CatalogueMobile.html" class="w-full inline-flex items-center justify-center min-h-[48px] px-lg bg-accent text-on-accent rounded font-label text-label-lg uppercase">
-        Découvrir la collection
+        DÃ©couvrir la collection
       </a>
     </section>
   </main>
@@ -165,13 +165,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script data-stitch-original-script="6d019e6e2cf57b59===../../images/prod_veste_technique.jpg">
     (function () {
-      var defaultCart = [{ id: 'veste', name: 'Veste Technique Oversize', price: 145, size: 'M', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBN7A77wlQBo3OMJ5N7s_9o2cq1PUcJsgTSPCeK7YLSe8GofzbRpBQvo2d2SsUpNv1pmkKkLyCClRfmixO5ccK1pHu_6wfTLV_ugnTvHZNRMArdOS05pPoKWjqZveBSRdChLcOUYg_aAhHDOvknxg2hRr3gJ48S-YwmXaKGxnMFfabprT2zGf07-jYO7FdpLVbP0cvL9c_J4KgoneEUTpGPOoqBjsqqJwGC12cr55clxPLlMeMeN1Htg15yLkM' }];
+      var defaultCart = [{ id: 'veste', name: 'Veste Technique Oversize', price: 145, size: 'M', qty: 1, img: '../../../img/visuel_veste_technique_prod_veste_technique.jpg.jpeg' }];
       function getCart() {
         try { var r = localStorage.getItem('nova_street_cart'); return r === null ? defaultCart.slice() : JSON.parse(r); }
         catch (e) { return defaultCart.slice(); }
       }
       function saveCart(c) { try { localStorage.setItem('nova_street_cart', JSON.stringify(c)); } catch (e) {} }
-      function fmt(v) { return v.toFixed(2).replace('.', ',') + ' €'; }
+      function fmt(v) { return v.toFixed(2).replace('.', ',') + ' â‚¬'; }
 
       function render() {
         var cart = getCart();
